@@ -1,0 +1,11 @@
+{
+  "services": [],
+  "summary": {
+    "total_services": 0,
+    "total_metrics": 0,
+    "critical_metrics": 0,
+    "service_types": {},
+    "environment": "prod",
+    "has_dependencies": false
+  }
+}
